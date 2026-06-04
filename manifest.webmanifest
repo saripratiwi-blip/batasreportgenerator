@@ -1,0 +1,15 @@
+{
+  "name": "BATAS Report Generator",
+  "short_name": "BATAS Reports",
+  "description": "Daily classroom reports for teachers and parents, generated with AI.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F9F5EF",
+  "theme_color": "#27B7B0",
+  "icons": [
+    { "src": "/icons/192.png",      "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/512.png",      "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
